@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-09-04T10:28:29.637072+00:00",
+  "base_url": "https://enterprise-ai-frontend-1035964186277.me-central1.run.app",
+  "passed": 12,
+  "total": 13,
+  "success": false,
+  "checks": [
+    {
+      "name": "friendly UI",
+      "passed": true,
+      "detail": "HTTP 200; simplified UI markers checked"
+    },
+    {
+      "name": "all company indexes",
+      "passed": true,
+      "detail": "5/5 available"
+    },
+    {
+      "name": "knowledge: ZX Bank",
+      "passed": false,
+      "detail": "route=knowledge; citations=0"
+    },
+    {
+      "name": "knowledge: Aventro Motors",
+      "passed": true,
+      "detail": "route=knowledge; citations=2"
+    },
+    {
+      "name": "knowledge: Cendara University",
+      "passed": true,
+      "detail": "route=knowledge; citations=1"
+    },
+    {
+      "name": "knowledge: CloudWay",
+      "passed": true,
+      "detail": "route=knowledge; citations=2"
+    },
+    {
+      "name": "knowledge: Velvera Technologies",
+      "passed": true,
+      "detail": "route=knowledge; citations=2"
+    },
+    {
+      "name": "read-only data analysis",
+      "passed": true,
+      "detail": "rows=2"
+    },
+    {
+      "name": "human approval gate",
+      "passed": true,
+      "detail": "requires_approval=True"
+    },
+    {
+      "name": "safe rejection",
+      "passed": true,
+      "detail": "status=rejected; queued=0"
+    },
+    {
+      "name": "grounded web research",
+      "passed": true,
+      "detail": "internal=3; web=4"
+    },
+    {
+      "name": "persistent session history",
+      "passed": true,
+      "detail": "stored_turns=8"
+    },
+    {
+      "name": "PDF generation",
+      "passed": true,
+      "detail": "HTTP 200; bytes=1771"
+    }
+  ]
+}

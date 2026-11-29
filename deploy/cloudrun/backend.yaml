@@ -1,0 +1,38 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: enterprise-ai-backend
+spec:
+  template:
+    metadata:
+      annotations:
+        autoscaling.knative.dev/maxScale: "5"
+        run.googleapis.com/cpu-throttling: "true"
+    spec:
+      containerConcurrency: 20
+      timeoutSeconds: 300
+      containers:
+        - image: REGION-docker.pkg.dev/PROJECT_ID/enterprise-ai/backend:latest
+          ports:
+            - containerPort: 8000
+          resources:
+            limits:
+              cpu: "1"
+              memory: 1Gi
+          env:
+            - name: APP_ENV
+              value: production
+            - name: COMMUNICATION_MODE
+              value: mock
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef: {name: enterprise-ai-database-url, key: latest}
+            - name: REDIS_URL
+              valueFrom:
+                secretKeyRef: {name: enterprise-ai-redis-url, key: latest}
+            - name: GEMINI_API_KEY
+              valueFrom:
+                secretKeyRef: {name: enterprise-ai-gemini-key, key: latest}
+            - name: TAVILY_API_KEY
+              valueFrom:
+                secretKeyRef: {name: enterprise-ai-tavily-key, key: latest}

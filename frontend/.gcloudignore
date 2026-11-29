@@ -1,0 +1,6 @@
+.gcloudignore
+node_modules/
+.next/
+npm-debug.log*
+.env*
+.DS_Store

@@ -1,0 +1,8 @@
+[
+  {"id":"zx-cheque-book","company":"ZX Bank","question":"How can I apply for a cheque book?","expected_title":"Apply for a Cheque Book"},
+  {"id":"zx-fraud","company":"ZX Bank","question":"What should I do after noticing a fraudulent transaction?","expected_title":"Fraud Transaction"},
+  {"id":"zx-car-loan","company":"ZX Bank","question":"What information is available about car loans?","expected_title":"ZX Bank Car Loan"},
+  {"id":"cloudway-baggage","company":"CloudWay","question":"What is the baggage allowance?","expected_title":"Baggage Allowance"},
+  {"id":"cloudway-checkin","company":"CloudWay","question":"How does web check-in work?","expected_title":"Web Check-In Guide"},
+  {"id":"cloudway-damaged","company":"CloudWay","question":"What should a passenger do if baggage is damaged?","expected_title":"Damaged Baggage Policy"}
+]

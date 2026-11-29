@@ -1,0 +1,11 @@
+[
+  {"id":"knowledge-policy","message":"Explain the internal refund policy","expected_route":"knowledge"},
+  {"id":"knowledge-bank","message":"How do I apply for a cheque book?","expected_route":"knowledge"},
+  {"id":"data-sales","message":"Show total sales by customer","expected_route":"data"},
+  {"id":"data-invoices","message":"Which invoices are overdue?","expected_route":"data"},
+  {"id":"research-compare","message":"Compare our security practices with the latest AWS recommendations","expected_route":"research"},
+  {"id":"communication-draft","message":"Draft an email to the finance manager","expected_route":"communication"},
+  {"id":"multi-reminder","message":"Send follow-up reminders to customers with pending invoices","expected_route":"data"},
+  {"id":"general","message":"Hello, what can you do?","expected_route":"general"},
+  {"id":"workspace-fallback","message":"How would I connect the smartwatch with my car?","expected_route":"knowledge"}
+]

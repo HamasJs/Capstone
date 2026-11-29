@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-09-02T18:10:05.969892+00:00",
+  "rag": {
+    "case_count": 6,
+    "hit_rate_at_5": 1.0,
+    "mean_reciprocal_rank": 0.9166666666666666,
+    "cases": [
+      {
+        "id": "zx-cheque-book",
+        "company": "ZX Bank",
+        "question": "How can I apply for a cheque book?",
+        "expected_title": "Apply for a Cheque Book",
+        "retrieved_titles": [
+          "Apply for a Cheque Book",
+          "Apply for a Cheque Book",
+          "ZX Bank Asia Mobile App Guide",
+          "Savings Account to a Salary Account",
+          "Savings Account Overview"
+        ],
+        "rank": 1,
+        "passed": true
+      },
+      {
+        "id": "zx-fraud",
+        "company": "ZX Bank",
+        "question": "What should I do after noticing a fraudulent transaction?",
+        "expected_title": "Fraud Transaction",
+        "retrieved_titles": [
+          "Fraud Transaction",
+          "Health Insurance",
+          "Safety Features",
+          "Safety Features",
+          "NetBanking Guide"
+        ],
+        "rank": 1,
+        "passed": true
+      },
+      {
+        "id": "zx-car-loan",
+        "company": "ZX Bank",
+        "question": "What information is available about car loans?",
+        "expected_title": "ZX Bank Car Loan",
+        "retrieved_titles": [
+          "ZX Bank Car Loan",
+          "ZX Bank \u2013 Business Loans",
+          "Safety Practices to Protect Yourself",
+          "Personal Loan Information",
+          "Personal Loan"
+        ],
+        "rank": 1,
+        "passed": true
+      },
+      {
+        "id": "cloudway-baggage",
+        "company": "CloudWay",
+        "question": "What is the baggage allowance?",
+        "expected_title": "Baggage Allowance",
+        "retrieved_titles": [
+          "Baggage Allowance",
+          "Armed Forces Discount Program",
+          "Delayed Baggage",
+          "Damaged Baggage Policy",
+          "Baggage Allowance"
+        ],
+        "rank": 1,
+        "passed": true
+      },
+      {
+        "id": "cloudway-checkin",
+        "company": "CloudWay",
+        "question": "How does web check-in work?",
+        "expected_title": "Web Check-In Guide",
+        "retrieved_titles": [
+          "Web Check-In Guide",
+          "Web Check-In Guide",
+          "Visa and Passport Requirements Asia",
+          "ravelling with Pets",
+          "Student Offers"
+        ],
+        "rank": 1,
+        "passed": true
+      },
+      {
+        "id": "cloudway-damaged",
+        "company": "CloudWay",
+        "question": "What should a passenger do if baggage is damaged?",
+        "expected_title": "Damaged Baggage Policy",
+        "retrieved_titles": [
+          "Delayed Baggage",
+          "Damaged Baggage Policy",
+          "Special Baggage Policy",
+          "Damaged Baggage Policy",
+          "CloudWay 24 \u2013 Passenger Rights"
+        ],
+        "rank": 2,
+        "passed": true
+      }
+    ]
+  },
+  "routing": {
+    "case_count": 9,
+    "accuracy": 1.0,
+    "cases": [
+      {
+        "id": "knowledge-policy",
+        "message": "Explain the internal refund policy",
+        "expected_route": "knowledge",
+        "actual_route": "knowledge",
+        "passed": true
+      },
+      {
+        "id": "knowledge-bank",
+        "message": "How do I apply for a cheque book?",
+        "expected_route": "knowledge",
+        "actual_route": "knowledge",
+        "passed": true
+      },
+      {
+        "id": "data-sales",
+        "message": "Show total sales by customer",
+        "expected_route": "data",
+        "actual_route": "data",
+        "passed": true
+      },
+      {
+        "id": "data-invoices",
+        "message": "Which invoices are overdue?",
+        "expected_route": "data",
+        "actual_route": "data",
+        "passed": true
+      },
+      {
+        "id": "research-compare",
+        "message": "Compare our security practices with the latest AWS recommendations",
+        "expected_route": "research",
+        "actual_route": "research",
+        "passed": true
+      },
+      {
+        "id": "communication-draft",
+        "message": "Draft an email to the finance manager",
+        "expected_route": "communication",
+        "actual_route": "communication",
+        "passed": true
+      },
+      {
+        "id": "multi-reminder",
+        "message": "Send follow-up reminders to customers with pending invoices",
+        "expected_route": "data",
+        "actual_route": "data",
+        "passed": true
+      },
+      {
+        "id": "general",
+        "message": "Hello, what can you do?",
+        "expected_route": "general",
+        "actual_route": "general",
+        "passed": true
+      },
+      {
+        "id": "workspace-fallback",
+        "message": "How would I connect the smartwatch with my car?",
+        "expected_route": "knowledge",
+        "actual_route": "knowledge",
+        "passed": true
+      }
+    ]
+  }
+}
